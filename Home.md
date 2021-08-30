@@ -1,5 +1,4 @@
 # The Bugstick
-[![Twitter](https://camo.githubusercontent.com/39cf1289b0217b9a89a83e2f8db0bcd68b6ddc4172431bd7d72bcb5f230ba6e1/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f636f6e746163742d747769747465722d626c75652e737667)](https://twitter.com/bobsterjs)
 
 <h1>The Bugstick is now open source, download the files <a href="https://github.com/bobsterjsdev/the-bugstick">here</a></h1>
 
